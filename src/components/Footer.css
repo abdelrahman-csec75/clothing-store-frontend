@@ -1,0 +1,68 @@
+.footer {
+  background: var(--card-bg);
+  color: var(--text-color);
+  border-top: 1px solid var(--border-color);
+  padding: 3rem 2rem 1.5rem;
+  margin-top: 4rem;
+  backdrop-filter: blur(12px);
+  transition: 0.3s ease;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+}
+
+.footer-section h3,
+.footer-section h4 {
+  margin-bottom: 1rem;
+}
+
+.footer-logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+.footer-section p {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 0.6rem;
+}
+
+.footer-section a {
+  text-decoration: none;
+  color: var(--text-color);
+  transition: 0.3s ease;
+  position: relative;
+}
+.footer-section a:hover {
+  color: var(--accent-color);
+  text-shadow: var(--neon-text-glow);
+}
+
+/* Social links */
+.social-icons {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-color);
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
